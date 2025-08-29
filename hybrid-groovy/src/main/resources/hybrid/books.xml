@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<books>
+  <book>
+    <title>Java 11 Handbook</title>
+    <author>John Doe</author>
+    <year>2021</year>
+    <price>49.99</price>
+  </book>
+  <book>
+    <title>Groovy in Action</title>
+    <author>Jane Smith</author>
+    <year>2019</year>
+    <price>39.99</price>
+  </book>
+  <book>
+    <title>Kotlin for Dummies</title>
+    <author>Alice Brown</author>
+    <year>2023</year>
+    <price>54.99</price>
+  </book>
+</books>

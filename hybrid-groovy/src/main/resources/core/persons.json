@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "details": {
+      "age": 30,
+      "city": "New York"
+    },
+    "hobbies": ["reading", "coding"]
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "details": {
+      "age": 25,
+      "city": "Los Angeles"
+    },
+    "hobbies": ["gaming"]
+  }
+]

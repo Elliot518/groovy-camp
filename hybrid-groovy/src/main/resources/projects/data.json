@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "mgr_lvm_id": "TST123456",
+      "mgr_store_code": "NB4",
+      "team_member": "[{\"ca_lvm_id\":\"TST099764\",\"ca_name\":\"Test Employee1\"},{\"ca_lvm_id\":\"TST179514\",\"ca_name\":\"Test Employee2\"},{\"ca_lvm_id\":\"TST014389\",\"ca_name\":\"Test Employee3\"},{\"ca_lvm_id\":\"TST125031\",\"ca_name\":\"Test Employee4\"}]",
+      "sales": "{\"sales_mtd\":3670929.19367078,\"sales_ytd\":36327340.8962724}",
+      "he": "{\"he_sales_mtd\":142477.870142476,\"he_share_mtd\":0.0388,\"he_share_store_mtd\":0.0629,\"he_sales_ytd\":1593362.82618361,\"he_share_ytd\":0.0439,\"he_share_store_ytd\":0.0507}",
+      "rtw": "{\"rtw_sales_mtd\":808716.850808691,\"rtw_share_mtd\":0.2203,\"rtw_share_store_mtd\":0.2093,\"rtw_qty_mtd\":73,\"rtw_qty_share_store_mtd\":19.2609,\"rtw_sales_ytd\":7146327.4483941,\"rtw_share_ytd\":0.1967,\"rtw_share_store_ytd\":0.2183,\"rtw_qty_ytd\":518,\"rtw_qty_share_store_ytd\":117.9615}",
+      "wcb": "{\"wcb_leather_sales_mtd\":441681.410441671,\"wcb_leather_share_mtd\":0.3589,\"wcb_leather_share_store_mtd\":0.4042,\"wcb_leather_sales_ytd\":5332654.75462937,\"wcb_leather_share_ytd\":0.34,\"wcb_leather_share_store_ytd\":0.3176}",
+      "vvic": "{\"vvic_ytd\":3,\"vvic_ytd_ly\":1,\"vvic_store_ytd\":2}",
+      "vic": "{\"vic_ytd\":67,\"vic_ytd_ly\":70,\"vic_store_ytd\":18}",
+      "repeater": "{\"repeater_ytd\":492,\"repeater_ytd_ly\":515,\"repeater_store_ytd\":105.521739130435}",
+      "wecom": "{\"wecom_ytd\":0.729051680883091,\"wecom_ytd_ly\":0.748961698200277,\"wecom_store_ytd\":0.704215040267754}"
+    }
+  ],
+  "errCode": 0,
+  "requestId": "5F3F7EBB-EA51-4490-BAEA-8E67529EDF45",
+  "errMsg": "success",
+  "apiLog": null
+}
+

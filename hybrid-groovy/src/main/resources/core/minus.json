@@ -1,0 +1,14 @@
+{
+  "id": 123,
+  "name": "John Doe",
+  "email": "john@example.com",
+  "password": "secret",
+  "age": 30,
+  "address": {
+    "street": "123 Main St",
+    "city": "Anytown",
+    "state": "CA"
+  },
+  "roles": ["user", "admin"]
+}
+
